@@ -7,8 +7,9 @@
 <ul>
     {% for email in emails %}
         <li> 
-            {% email.email %}: {% email.number %}
+            {{ email.email }} : {{ email.number }}
         </li>
+        
     {% endfor %}
 </ul>     
 
