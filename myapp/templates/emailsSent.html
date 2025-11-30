@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %} Emails {% endblock %}
+
+{% block content %} 
+
+<h1> Email list </h1>
+<ul>
+    {% for email in emails %}
+        <li> 
+            {% email.email %}: {% email.number %}
+        </li>
+    {% endfor %}
+</ul>     
+
+{% endblock %}
